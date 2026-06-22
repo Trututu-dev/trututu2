@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1",
+    "name": "Alex Kovac",
+    "role": "Founder & Creative Director",
+    "bio": "10+ years building products that move markets. Previously at Apple, Stripe, and Linear.",
+    "avatar": "/team/alex.jpg",
+    "links": {
+      "twitter": "https://twitter.com/alexkovac",
+      "linkedin": "https://linkedin.com/in/alexkovac"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Mia Rossi",
+    "role": "Head of Engineering",
+    "bio": "Ex-Google engineer obsessed with performance. Builds systems that scale from 1 to 10 million users.",
+    "avatar": "/team/mia.jpg",
+    "links": {
+      "github": "https://github.com/miarossi",
+      "linkedin": "https://linkedin.com/in/miarossi"
+    }
+  },
+  {
+    "id": "3",
+    "name": "Omar Hassan",
+    "role": "Lead AI Architect",
+    "bio": "ML researcher turned product builder. Specializes in LLM fine-tuning and real-time inference systems.",
+    "avatar": "/team/omar.jpg",
+    "links": {
+      "twitter": "https://twitter.com/omarhassan",
+      "linkedin": "https://linkedin.com/in/omarhassan"
+    }
+  },
+  {
+    "id": "4",
+    "name": "Yuki Tanaka",
+    "role": "3D & Motion Lead",
+    "bio": "Former game developer and VR pioneer. Brings cinematic quality to every digital experience.",
+    "avatar": "/team/yuki.jpg",
+    "links": {
+      "linkedin": "https://linkedin.com/in/yukitanaka"
+    }
+  }
+]

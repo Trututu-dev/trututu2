@@ -1,0 +1,50 @@
+[
+  {
+    "id": "websites",
+    "title": "Websites",
+    "description": "Cinematic digital experiences that convert visitors into believers. We craft sites that move like products and perform like platforms.",
+    "icon": "Globe",
+    "color": "#1677FF",
+    "features": ["Next.js / React", "3D & WebGL", "CMS Integration", "Performance-first", "SEO Architecture"]
+  },
+  {
+    "id": "mobile-apps",
+    "title": "Mobile Apps",
+    "description": "Native iOS and Android applications with precision engineering. From MVP to million users, built to scale.",
+    "icon": "Smartphone",
+    "color": "#FF4400",
+    "features": ["React Native", "Swift / Kotlin", "Real-time Sync", "Offline-first", "App Store Optimization"]
+  },
+  {
+    "id": "ai-systems",
+    "title": "AI Systems",
+    "description": "Custom AI pipelines, fine-tuned models, and intelligent automation. We build the AI layer that makes your product unfair competition.",
+    "icon": "Brain",
+    "color": "#2F7BFF",
+    "features": ["LLM Fine-tuning", "RAG Pipelines", "Computer Vision", "NLP Processing", "AI APIs"]
+  },
+  {
+    "id": "saas-platforms",
+    "title": "SaaS Platforms",
+    "description": "Multi-tenant platforms built for growth. Billing, auth, analytics, and developer experience — production-ready from day one.",
+    "icon": "Layers",
+    "color": "#FF6633",
+    "features": ["Multi-tenancy", "Stripe Billing", "Admin Dashboards", "API-first Design", "Analytics Layer"]
+  },
+  {
+    "id": "vr-experiences",
+    "title": "VR Experiences",
+    "description": "Spatial computing and immersive environments. From WebXR demos to full Meta Quest applications, we build worlds.",
+    "icon": "Glasses",
+    "color": "#9B6DFF",
+    "features": ["WebXR / A-Frame", "Meta Quest", "Spatial UI", "Real-time 3D", "Haptic Design"]
+  },
+  {
+    "id": "automation",
+    "title": "Automation",
+    "description": "End-to-end workflow automation that eliminates manual work. We integrate, automate, and optimize every touchpoint in your operation.",
+    "icon": "Zap",
+    "color": "#FFB800",
+    "features": ["n8n / Zapier", "Custom Scripts", "API Bridges", "Data Pipelines", "AI Workflows"]
+  }
+]

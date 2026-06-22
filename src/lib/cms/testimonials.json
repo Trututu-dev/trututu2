@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Sarah Chen",
+    "role": "Chief Product Officer",
+    "company": "Meridian Health",
+    "quote": "TRUTUTU didn't just build us a product — they built us a competitive moat. The AI system they delivered in 8 weeks would have taken our internal team 18 months.",
+    "avatar": "/avatars/sarah.jpg",
+    "rating": 5
+  },
+  {
+    "id": "2",
+    "name": "Marcus Velde",
+    "role": "Founder & CEO",
+    "company": "Flux Capital",
+    "quote": "The attention to motion design and performance is unlike anything I've seen from a development studio. Every pixel has intention. Our conversion rate doubled.",
+    "avatar": "/avatars/marcus.jpg",
+    "rating": 5
+  },
+  {
+    "id": "3",
+    "name": "Nadia Osei",
+    "role": "Head of Digital",
+    "company": "Aurum Retail Group",
+    "quote": "They built our VR showroom experience in 12 weeks and it contributed to $18M in influenced revenue in the first quarter alone. Remarkable team.",
+    "avatar": "/avatars/nadia.jpg",
+    "rating": 5
+  },
+  {
+    "id": "4",
+    "name": "James Kowalski",
+    "role": "CTO",
+    "company": "NordLayer",
+    "quote": "TRUTUTU's engineering quality is exceptional. Their code is clean, scalable, and their architecture decisions have saved us from technical debt we would have accumulated elsewhere.",
+    "avatar": "/avatars/james.jpg",
+    "rating": 5
+  }
+]

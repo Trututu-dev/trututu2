@@ -1,0 +1,54 @@
+[
+  {
+    "id": "paylink-platform",
+    "title": "PayLink Platform",
+    "category": "SaaS",
+    "description": "Next-generation payment infrastructure for global businesses",
+    "challenge": "The client needed a scalable payment gateway handling 10M+ transactions monthly across 40 currencies with sub-100ms latency.",
+    "solution": "We built a distributed microservices architecture with real-time fraud detection, smart routing, and a developer-first API layer.",
+    "results": ["$2.4B processed in first year", "99.99% uptime SLA", "68ms average latency", "40+ currencies supported"],
+    "image": "/projects/paylink.jpg",
+    "color": "#1677FF",
+    "tags": ["SaaS", "Fintech", "API"],
+    "year": "2024"
+  },
+  {
+    "id": "nova-ai",
+    "title": "Nova AI Assistant",
+    "category": "AI System",
+    "description": "Enterprise AI co-pilot for knowledge management and automation",
+    "challenge": "A Fortune 500 firm needed an AI system that could process internal documents, answer employee queries, and automate workflows across 12 departments.",
+    "solution": "RAG-powered AI with custom fine-tuning on proprietary data, integrated with existing enterprise tools via secure API bridges.",
+    "results": ["83% reduction in support tickets", "4.2 hours saved per employee/week", "94% accuracy on domain queries", "12 departments integrated"],
+    "image": "/projects/nova.jpg",
+    "color": "#FF4400",
+    "tags": ["AI", "Automation", "Enterprise"],
+    "year": "2024"
+  },
+  {
+    "id": "verso-app",
+    "title": "Verso Mobile App",
+    "category": "Mobile App",
+    "description": "Immersive reading and learning platform with adaptive AI",
+    "challenge": "Build a mobile-first platform that makes long-form content engaging, measurable, and personalized for 500K+ users.",
+    "solution": "React Native app with AI-powered content summarization, personalized learning paths, and social reading features.",
+    "results": ["500K users in 6 months", "4.9 App Store rating", "62 min average session", "3x user retention vs industry"],
+    "image": "/projects/verso.jpg",
+    "color": "#2F7BFF",
+    "tags": ["Mobile", "AI", "Consumer"],
+    "year": "2023"
+  },
+  {
+    "id": "zenith-vr",
+    "title": "Zenith VR Commerce",
+    "category": "VR Experience",
+    "description": "Virtual reality showroom for luxury automotive brand",
+    "challenge": "Enable premium car buyers to configure and experience vehicles in photorealistic VR before physical showroom visits.",
+    "solution": "WebXR experience with real-time ray tracing, haptic feedback support, and live sales consultant integration.",
+    "results": ["340% increase in test drives", "$18M influenced revenue", "22 min avg VR session", "98% satisfaction score"],
+    "image": "/projects/zenith.jpg",
+    "color": "#9B6DFF",
+    "tags": ["VR", "Luxury", "Commerce"],
+    "year": "2024"
+  }
+]
